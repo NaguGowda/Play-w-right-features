@@ -1,0 +1,17 @@
+row count: 7
+col count: 4
+2 nd row data: ['Learn Java', 'Mukesh', 'Java', '500']
+row data: ['Learn Selenium', 'Amit', 'Selenium', '300']
+row data: ['Learn Java', 'Mukesh', 'Java', '500']
+row data: ['Learn JS', 'Animesh', 'Javascript', '300']
+row data: ['Master In Selenium', 'Mukesh', 'Selenium', '3000']
+row data: ['Master In Java', 'Amod', 'JAVA', '2000']
+row data: ['Master In JS', 'Amit', 'Javascript', '1000']
+row data: Amit
+row data: Mukesh
+the Mukesh and Learn Java
+row data: Animesh
+row data: Mukesh
+the Mukesh and Master In Selenium
+row data: Amod
+row data: Amit

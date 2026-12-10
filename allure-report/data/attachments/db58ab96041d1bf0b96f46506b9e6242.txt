@@ -1,0 +1,2 @@
+checking date is  Check-in date
+checkout date is  Check-out date
