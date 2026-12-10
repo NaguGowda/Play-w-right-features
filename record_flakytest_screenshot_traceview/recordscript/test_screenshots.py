@@ -5,7 +5,7 @@ import pytest
 from patchright.async_api import Playwright
 from patchright.sync_api import expect
 
-@pytest.Mark.sanity
+@pytest.mark.sanity
 def test_screenshotss(playwright:Playwright):
     browser = playwright.chromium.launch(headless=False, args=['--start--maximize'])
     context = browser.new_context(no_viewport=True)

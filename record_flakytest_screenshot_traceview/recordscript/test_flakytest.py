@@ -3,7 +3,7 @@ from multiprocessing import context
 import pytest
 from playwright.sync_api import Page
 
-@pytest.Mark.sanity
+@pytest.mark.sanity
 def test_flaky(page:Page):
     page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login')
     page.get_by_placeholder("Username").fill("Admin")

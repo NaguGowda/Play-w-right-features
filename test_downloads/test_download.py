@@ -1,9 +1,10 @@
 import os
 
+import pytest
 # https://testautomationpractice.blogspot.com/p/download-files_25.html
 from playwright.sync_api import Page, expect
 
-
+@pytest.mark.sanity
 def test_fileupload(page:Page):
     page.goto("https://testautomationpractice.blogspot.com/p/download-files_25.html")
     page.locator("#inputText").fill("Hello Im here dude")

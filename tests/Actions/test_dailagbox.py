@@ -45,7 +45,7 @@ def test_confirmdailog(page:Page):
     print(text)
     expect(page.locator("#demo")).to_have_text("You pressed Cancel!")
 
-
+@pytest.mark.sanity
 def test_confirmdailog(page:Page):
     page.goto("https://testautomationpractice.blogspot.com/")
     page.on("dialog", lambda dailog: dailog.accept("LavuNagu"))

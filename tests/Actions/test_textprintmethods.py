@@ -1,6 +1,7 @@
+import pytest
 from playwright.sync_api import Page
 
-
+@pytest.mark.sanity
 def test_textprintmethos(page:Page):
     page.goto("https://www.flipkart.com/")
     page.locator("//span[@role='button']").click()

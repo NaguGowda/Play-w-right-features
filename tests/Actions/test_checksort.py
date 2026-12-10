@@ -1,6 +1,7 @@
+import pytest
 from playwright.sync_api import Page
 
-
+@pytest.mark.sanity
 def test_checksor(page:Page):
     page.goto("https://testautomationpractice.blogspot.com/")
 

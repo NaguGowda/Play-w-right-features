@@ -7,7 +7,7 @@ from idlelib import browser
 
 from playwright.sync_api import sync_playwright, Page
 
-@pytest.Mark.sanity
+@pytest.mark.sanity
 def test_gemini(page:Page):
     # with sync_playwright() as p:
     # browser = p.chromium.launch(headless=True)

@@ -2,13 +2,11 @@ from idlelib import browser
 
 from playwright.sync_api import sync_playwright, Page
 
-@pytest.Mark.sanity
+
 def test_gemini(page:Page):
     # with sync_playwright() as p:
     # browser = p.chromium.launch(headless=True)
     # page = browser.new_page()
-
-    page.goto("https://testautomationpractice.blogspot.com/")
 
     # 1    . Click the input field to open the calendar popup
     # Adjust the locator if needed (e.g., targeting the second input box)

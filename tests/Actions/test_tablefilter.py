@@ -1,6 +1,7 @@
 import pytest
 from playwright.sync_api import Page, expect
 
+@pytest.mark.sanity
 # @pytest.mark.skip(reason="skip")
 def test_pagin(page:Page):
     page.goto("https://datatables.net/examples/core/basic_init/zero_configuration.html")

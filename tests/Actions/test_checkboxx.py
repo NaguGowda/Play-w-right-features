@@ -1,7 +1,8 @@
 # from patchright.async_api import Page, expect
+import pytest
 from playwright.sync_api import Page, expect
 
-
+@pytest.mark.sanity
 def test_inn(page: Page):
     page.goto("https://testautomationpractice.blogspot.com/")
 
