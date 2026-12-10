@@ -1,9 +1,10 @@
+import pytest
 from playwright.sync_api import Page, expect
 
 # def select_checkin(page,year, month, day):
 
 
-
+@pytest.Mark.sanity
 def test_caleboostrap(page:Page):
     page.goto("https://www.booking.com/")
     opo =page.locator("//button[@aria-label='Dismiss sign-in info.']").click()

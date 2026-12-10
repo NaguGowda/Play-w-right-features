@@ -1,9 +1,10 @@
 from multiprocessing import context
 
+import pytest
 from patchright.async_api import Playwright
 from patchright.sync_api import expect
 
-
+@pytest.Mark.sanity
 def test_record_all(playwright:Playwright):
     browser = playwright.chromium.launch(headless=False)
     context = browser.new_context(

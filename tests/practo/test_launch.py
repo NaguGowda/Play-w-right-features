@@ -3,7 +3,7 @@ from ast import main
 from playwright.sync_api import sync_playwright, expect
 from browser_manager import BrowserLauncher  # Importing your OOP class
 
-
+@pytest.Mark.sanity
 def test_locators():
     url = "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"
     browsers_to_test = ["chromium"] #"firefox", "webkit"

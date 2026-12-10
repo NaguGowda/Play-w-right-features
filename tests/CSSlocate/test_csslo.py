@@ -1,11 +1,12 @@
 # https://demowebshop.tricentis.com/
-from pydoc import browse
+# from pydoc import browser
 
 import chromium
+import pytest
 from playwright._impl import browser
 from playwright.sync_api import Page
 
-
+@pytest.Mark.sanity
 def test_css(page:Page):
     page.goto("https://demowebshop.tricentis.com/")
     title = page.get_by_title("Tricentis Demo Web Shop")

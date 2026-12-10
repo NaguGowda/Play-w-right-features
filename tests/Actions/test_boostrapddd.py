@@ -1,6 +1,7 @@
+import pytest
 from playwright.sync_api import Page, expect
 
-
+@pytest.Mark.sanity
 def test_boostrapd(page:Page):
 
     page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
