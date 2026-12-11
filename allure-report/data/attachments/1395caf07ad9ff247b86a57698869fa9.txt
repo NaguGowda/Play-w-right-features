@@ -1,4 +1,0 @@
-original: [['Cat', 'Cheetah', 'Deer', 'Dog', 'Elephant', 'Fox', 'Giraffe', 'Lion', 'Rabbit', 'Zebra']]
-ssorted: [['Cat', 'Cheetah', 'Deer', 'Dog', 'Elephant', 'Fox', 'Giraffe', 'Lion', 'Rabbit', 'Zebra']]
-['Cat', 'Cheetah', 'Deer', 'Dog', 'Elephant', 'Fox', 'Giraffe', 'Lion', 'Rabbit', 'Zebra']
-all tests passed sorted

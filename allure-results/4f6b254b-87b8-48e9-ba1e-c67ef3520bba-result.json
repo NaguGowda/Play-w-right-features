@@ -1,0 +1,1 @@
+{"name": "test_inn[chromium]", "status": "passed", "parameters": [{"name": "browser_name", "value": "'chromium'"}], "start": 1797018017966, "stop": 1797018025616, "uuid": "6dabb37d-5d5b-42f9-8cdb-b31c1bf39a24", "testCaseId": "7a6112007121850787fa5bce0c0a33f8", "fullName": "tests.Actions.test_checkbox#test_inn", "titlePath": ["tests", "Actions", "test_checkbox.py"]}

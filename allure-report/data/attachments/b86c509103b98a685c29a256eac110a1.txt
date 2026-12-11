@@ -1,2 +1,0 @@
-all the days are  :  7
-len(checkboxxx) is : 7
