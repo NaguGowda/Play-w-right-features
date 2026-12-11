@@ -1,9 +1,7 @@
 # https://demowebshop.tricentis.com/
 # from pydoc import browser
 
-import chromium
 import pytest
-from playwright._impl import browser
 from playwright.sync_api import Page
 
 @pytest.mark.sanity

@@ -8,3 +8,4 @@ openpyxl
 Faker
 python-slugify
 pytest-playwright
+patchright
